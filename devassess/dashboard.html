@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · DevAssess</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dash-body">
+
+  <div class="dash-wrap">
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="logo-mark">Dev<span>Assess</span></div>
+      <div class="user-pill">
+        <div class="avatar" id="dash-avatar">--</div>
+        <span id="dash-name">Loading...</span>
+        <button class="btn-logout" id="logout-btn">logout</button>
+      </div>
+    </div>
+
+    <!-- Stat cards -->
+    <div class="dash-grid">
+      <div class="stat-card">
+        <div class="stat-label">Problems solved</div>
+        <div class="stat-value">48</div>
+        <div class="stat-delta">↑ 6 this week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Acceptance rate</div>
+        <div class="stat-value">71%</div>
+        <div class="stat-delta">↑ 4% from last month</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Current streak</div>
+        <div class="stat-value">12d</div>
+        <div class="stat-delta">Personal best: 19d</div>
+      </div>
+    </div>
+
+    <!-- Bottom panels -->
+    <div class="dash-bottom">
+
+      <!-- Activity feed -->
+      <div class="panel">
+        <div class="panel-title">Recent activity</div>
+
+        <div class="activity-item">
+          <div class="dot dot-green"></div>
+          <div class="act-text">Solved <b>Search in Rotated Sorted Array</b> — Binary Search</div>
+          <div class="act-time">2h ago</div>
+        </div>
+        <div class="activity-item">
+          <div class="dot dot-red"></div>
+          <div class="act-text">Failed <b>LCS Profile Vectors</b> — DP (TLE on last case)</div>
+          <div class="act-time">5h ago</div>
+        </div>
+        <div class="activity-item">
+          <div class="dot dot-green"></div>
+          <div class="act-text">Solved <b>Find First and Last Position</b> — leftmost-valid BS</div>
+          <div class="act-time">Yesterday</div>
+        </div>
+        <div class="activity-item">
+          <div class="dot dot-gray"></div>
+          <div class="act-text">Attempted <b>HackOn with Amazon 6.0</b> — SQL + C++ round</div>
+          <div class="act-time">2d ago</div>
+        </div>
+      </div>
+
+      <!-- Study queue / tasks -->
+      <div class="panel">
+        <div class="panel-title">Study queue</div>
+
+        <div class="task-item" id="t1">
+          <div class="task-check" data-task="t1"></div>
+          <div class="task-text">Binary search edge cases</div>
+          <span class="badge badge-high">High</span>
+        </div>
+        <div class="task-item" id="t2">
+          <div class="task-check done" data-task="t2"></div>
+          <div class="task-text done">unordered_map vs map</div>
+          <span class="badge badge-low">Done</span>
+        </div>
+        <div class="task-item" id="t3">
+          <div class="task-check" data-task="t3"></div>
+          <div class="task-text">Sliding window patterns</div>
+          <span class="badge badge-med">Med</span>
+        </div>
+        <div class="task-item" id="t4">
+          <div class="task-check" data-task="t4"></div>
+          <div class="task-text">DP — LCS optimisation</div>
+          <span class="badge badge-high">High</span>
+        </div>
+        <div class="task-item" id="t5">
+          <div class="task-check" data-task="t5"></div>
+          <div class="task-text">SQL correlated subqueries</div>
+          <span class="badge badge-med">Med</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

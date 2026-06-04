@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register · DevAssess</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-title">Create account</div>
+    <div class="card-sub">// Round 2 · Development Assessment</div>
+
+    <div class="row">
+      <div class="field">
+        <label>First name</label>
+        <input id="reg-first" type="text" placeholder="Khush" autocomplete="given-name">
+        <div class="error-msg" id="err-first">Required</div>
+      </div>
+      <div class="field">
+        <label>Last name</label>
+        <input id="reg-last" type="text" placeholder="Preet" autocomplete="family-name">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Email</label>
+      <input id="reg-email" type="email" placeholder="you@thapar.edu" autocomplete="email">
+      <div class="error-msg" id="err-email">Enter a valid email</div>
+    </div>
+
+    <div class="field">
+      <label>Password</label>
+      <input id="reg-pass" type="password" placeholder="min 6 characters" autocomplete="new-password">
+      <div class="error-msg" id="err-pass">Minimum 6 characters</div>
+    </div>
+
+    <div class="field">
+      <label>Confirm password</label>
+      <input id="reg-pass2" type="password" placeholder="repeat password" autocomplete="new-password">
+      <div class="error-msg" id="err-pass2">Passwords don't match</div>
+    </div>
+
+    <div class="error-msg" id="err-general" style="margin-bottom:8px; font-size:13px;"></div>
+
+    <button class="btn btn-primary" id="reg-btn">Register →</button>
+
+    <div class="link-row">
+      Already have an account? <a href="login.html">Sign in</a>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>
